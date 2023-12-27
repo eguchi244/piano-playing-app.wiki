@@ -1,52 +1,54 @@
-# Laravel9テンプレート
+# ポートフォリオ
 
 ## 概要
-Laravel9をDockerで導入したテンプレートです。   
+Javascriptで実装したweb簡易アプリです。
+アプリ名：PianoPlayingApp
 
-## 目的＆内容
-下記のシステム構成でのテンプレートに使用することを目的にしています。  
-この README は Github からローカル環境に構築するための手順です。
+## 制作経緯
+本アプリはJavascriptの復習のために作成しました。
+
+## 要件&仕様
+本アプリは下記の
+
+* 各鍵盤に応じて音階が表示されて音が鳴る
+* 自動演奏ボタンで「チューリップ」と「きらきら星」のどちらかがランダムで自動演奏される
+* 演奏中止ボタンで演奏が中止される
+
+を要件とする簡易なアプリです。
 
 ## システム構成
-【システム構成】
-* フレームワーク ： Laravel Framework 9.x.x
-* フロントエンドビルドツール ： LaravelVite
-* データベース ： MYSQL 5.7.36
-* DB管理ツール ： phpMyAdmin latest
-* PHP ： PHP 8.0.x
-* Nginx ： Nginx latest
-* Node.js ： node 14.18-alpine
+【技術スタック】
+* HTML, CSS
+* Javascript
+* Web Audio API
 
 【ディレクトリ構成】
 ```
-laravel9-build-template（ルートディレクトリ）
-├── docker-compose.yml
-├── docker 
-│   ├── php 
-│   │   ├── Dockerfile 
-│   │   └── php.ini 
-│   └── nginx 
-│       └── default.conf 
-├── phpMyAdmin
-└── src 
-    └──  Laravel9TestProject（Laravelのプロジェクトディレクトリ）
+piano-playing-app（ルートディレクトリ）
+├── src
+│   ├── index.html
+│   ├── main.js
+│   └── style.css
+├── .gitignore
+└── README.md
 ```
 
-
 ## 環境構築
+Github から PianoPlayingApp をローカル環境に構築する手順です。
 任意の作業フォルダ内で下記を実施してください。
 
 1. GitHubよりプロジェクトをダウンロードする
 ```
 $ git clone https://github.com/eguchi244/piano-playing-app.git
-$ cd piano-playing-app
 ```
-2. TXT
 
 ## 動作確認
-1. ブラウザでLaravelのデフォルトページの表示を確認する  
-ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
-2. phpMyAdmin（DB管理ツール）の表示を確認する  
-ブラウザに [http://localhost:8080](http://localhost:8080) でアクセスして表示されればOKです。
+1. srcディレクトリ内の index.html をダブルクリックする 
+ブラウザに PianoPlayingApp が表示されます。
+2. 「ドレミファソラシド」の鍵盤をクリックする  
+各鍵盤に応じて音階が表示されて音が鳴ります。
+3. 自動演奏ボタンをクリックする
+「チューリップ」と「きらきら星」のどちらかがランダムで自動演奏されます。
+
 
 以上です。
