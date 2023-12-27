@@ -1,7 +1,7 @@
 # ポートフォリオ
 
 ## 概要
-Javascriptで実装したweb簡易アプリです。
+Javascriptで実装したweb簡易アプリです。   
 アプリ名：PianoPlayingApp
 
 ## 制作経緯
@@ -49,6 +49,3 @@ $ git clone https://github.com/eguchi244/piano-playing-app.git
 各鍵盤に応じて音階が表示されて音が鳴ります。
 3. 自動演奏ボタンをクリックする
 「チューリップ」と「きらきら星」のどちらかがランダムで自動演奏されます。
-
-
-以上です。
