@@ -29,6 +29,7 @@ piano-playing-app（ルートディレクトリ）
 │   ├── index.html
 │   ├── main.js
 │   └── style.css
+├── img
 ├── .gitignore
 └── README.md
 ```
